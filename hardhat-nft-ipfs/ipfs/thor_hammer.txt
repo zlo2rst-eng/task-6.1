@@ -1,0 +1,6 @@
+{
+  "name": "Thor's hammer",
+  "description": "Mjölnir, the legendary hammer of the Norse god of thunder.",
+  "image": "https://bafybeibren22musqfs36r2gg4pz6i3b5hvqdsa7w3ot5w2s27jduriiyxe.ipfs.dweb.link?filename=tor_hammer.png",
+  "strength": 20
+}

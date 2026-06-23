@@ -1,0 +1,21 @@
+{
+  "name": "hardhat-nft-ipfs",
+  "version": "1.0.0",
+  "description": "Hardhat NFT IPFS project — ERC-721 GameItem",
+  "main": "index.js",
+  "scripts": {
+    "test": "hardhat test",
+    "compile": "hardhat compile",
+    "node": "hardhat node",
+    "deploy": "hardhat ignition deploy ignition/modules/TokenDeploy.js --network localhost"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ignition-ethers": "^0.15.0",
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.2"
+  }
+}

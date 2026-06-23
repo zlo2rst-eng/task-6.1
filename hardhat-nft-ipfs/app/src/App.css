@@ -1,0 +1,23 @@
+.App {
+  max-width: 720px;
+  margin: 40px auto;
+  padding: 0 20px;
+  font-family: system-ui, sans-serif;
+  text-align: center;
+}
+
+.App label {
+  display: inline-block;
+  margin: 8px 0;
+}
+
+.App input {
+  margin-left: 8px;
+  padding: 4px 8px;
+}
+
+.App button {
+  margin: 8px 0;
+  padding: 8px 16px;
+  cursor: pointer;
+}
